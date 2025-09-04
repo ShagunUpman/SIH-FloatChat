@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FloatChat – AI for Ocean Data</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="page-loader" id="pageLoader">
+    <div class="loader-spinner"></div>
+  </div>
+
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <video autoplay muted loop playsinline class="hero-video">
+      <source src="ocean.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+
+    <div class="particles" id="particles"></div>
+    
+    <header>
+      <div class="logo">F</div>
+      <nav class="nav-menu">
+        <a href="chatbot.html" class="nav-item">Chatbot</a>
+        <a href="data-explorer.html" class="nav-item">Previous Data</a>
+        <a href="signin.html" class="nav-item">Sign In / Sign Up</a>
+      </nav>
+    </header>
+
+    <div class="hero-content">
+      <div class="hero-subtitle">AI-Powered Conversational Ocean Data</div>
+      <h1 class="hero-title">FloatChat</h1>
+      <p class="hero-description">
+        FloatChat makes ARGO/AgroBot NetCDF ocean data accessible to everyone. We convert
+        complex NetCDF files into searchable vectors and pair them with an LLM so any user can
+        ask natural-language questions about salinity, temperature, currents, and more—and get
+        instant answers with clear visualizations.
+      </p>
+      <a href="#articles" class="cta-button">
+        Get Started
+        <span class="arrow">→</span>
+      </a>
+    </div>
+
+    <div class="scroll-indicator">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section class="articles animate-on-scroll" id="articles">
+    <div class="section-header">
+      <div class="section-subtitle">Services</div>
+      <h2 class="section-title">What We Offer</h2>
+      <p class="section-description">
+        Ask questions, explore historical records, and understand the ocean at a glance. FloatChat
+        turns raw ocean measurements into readable insights and interactive charts.
+      </p>
+    </div>
+
+    <div class="cards-grid">
+      <article class="article-card">
+        <div class="card-image" style="background-image: url('https://images.pexels.com/photos/932638/pexels-photo-932638.jpeg');"></div>
+        <div class="card-content">
+          <div class="card-category">Chatbot</div>
+          <h3 class="card-title">Ask the Ocean</h3>
+          <p class="card-description">Query salinity, temperature, and more in plain English. Get answers with auto-generated charts and summaries.</p>
+        </div>
+        <div class="read-more">→</div>
+      </article>
+
+      <article class="article-card">
+        <div class="card-image" style="background-image: url('https://images.pexels.com/photos/12734589/pexels-photo-12734589.jpeg');"></div>
+        <div class="card-content">
+          <div class="card-category">Previous Data</div>
+          <h3 class="card-title">Historical Explorer</h3>
+          <p class="card-description">Jump to any month and year—e.g., August 2023—and filter by metric such as salinity or temperature.</p>
+        </div>
+        <div class="read-more">→</div>
+      </article>
+
+      <article class="article-card">
+        <div class="card-image" style="background-image: url('https://images.pexels.com/photos/261403/pexels-photo-261403.jpeg');"></div>
+        <div class="card-content">
+          <div class="card-category">About Us</div>
+          <h3 class="card-title">Why FloatChat</h3>
+          <p class="card-description">We convert NetCDF → SQLite → Vector DB and use LLMs so non-coders can understand ocean data effortlessly.</p>
+        </div>
+        <div class="read-more">→</div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Stats -->
+  <section class="stats animate-on-scroll">
+    <div class="stats-grid">
+      <div class="stat-item">
+        <div class="stat-number" data-target="5">0</div>
+        <div class="stat-label">Years of Data</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number" data-target="120000">0</div>
+        <div class="stat-label">Data Points Processed</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number" data-target="50">0</div>
+        <div class="stat-label">Ocean Regions</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number" data-target="300">0</div>
+        <div class="stat-label">Datasets Indexed</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter -->
+  <section class="newsletter animate-on-scroll" id="newsletter">
+    <div class="newsletter-content">
+      <div class="section-subtitle">Stay Connected</div>
+      <h2 class="section-title">Join Our Journey</h2>
+      <p class="section-description">
+        Get access to product updates, dataset additions, and feature releases from FloatChat—delivered to your inbox.
+      </p>
+      <form class="newsletter-form">
+        <input type="email" class="newsletter-input" placeholder="Enter your email address" required>
+        <button type="submit" class="newsletter-button">Subscribe</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="animate-on-scroll">
+    <div class="footer-content">
+      <div class="footer-section">
+        <h3>FloatChat</h3>
+        <p>Making ocean data accessible through AI-powered conversations and visual visualizations.</p>
+      </div>
+      <div class="footer-section">
+        <h3>Quick Links</h3>
+        <p><a href="chatbot.html">Chatbot</a></p>
+        <p><a href="data-explorer.html">Previous Data</a></p>
+        <p><a href="#articles">Services</a></p>
+        <p><a href="signin.html">Sign In / Sign Up</a></p>
+      </div>
+      <div class="footer-section">
+        <h3>Connect</h3>
+        <p><a href="#">Instagram</a></p>
+        <p><a href="#">Twitter</a></p>
+        <p><a href="#">YouTube</a></p>
+        <p><a href="#">Newsletter</a></p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2024 FloatChat. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
